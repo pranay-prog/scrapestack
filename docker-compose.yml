@@ -1,0 +1,16 @@
+services:
+  scraper:          # one-off job: scrape everything into the shared volume
+    build: .
+    command: python -m scrapestack.cli all
+    volumes: [ "scraped-data:/app/data/output" ]
+    environment:
+      - SCRAPER_PROXY=${SCRAPER_PROXY:-}
+  api:              # serves the SQLite DB once the scraper finishes
+    build: .
+    ports: [ "8000:8000" ]
+    volumes: [ "scraped-data:/app/data/output" ]
+    depends_on:
+      scraper:
+        condition: service_completed_successfully
+volumes:
+  scraped-data:
