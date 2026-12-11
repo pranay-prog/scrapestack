@@ -1,0 +1,59 @@
+
+== books_per_category ==
+category        books  avg_price  avg_rating
+Default         152    34.39      2.84      
+Nonfiction      110    34.26      2.88      
+Sequential Art  75     34.57      2.97      
+Add a comment   67     35.8       2.76      
+Fiction         65     36.07      3.18      
+Young Adult     54     35.45      3.3       
+Fantasy         48     39.59      3.08      
+Romance         35     33.93      2.63      
+Mystery         32     31.72      2.94      
+Food and Drink  30     31.41      2.9       
+
+== best_value_books ==
+title                                          category        price  rating  stock
+An Abundance of Katherines                     Young Adult     10.0   5       5    
+Greek Mythic History                           Default         10.23  5       14   
+The Power Greens Cookbook: 140 Delicious Supe  Food and Drink  11.05  5       5    
+Dear Mr. Knightley                             Fiction         11.21  5       14   
+The Darkest Corners                            Young Adult     11.33  5       5    
+Naturally Lean: 125 Nourishing Gluten-Free, P  Food and Drink  11.38  5       7    
+Fruits Basket, Vol. 2 (Fruits Basket #2)       Sequential Art  11.64  5       2    
+Old School (Diary of a Wimpy Kid #10)          Humor           11.83  5       14   
+Superman Vol. 1: Before Truth (Superman by Ge  Sequential Art  11.89  5       14   
+Every Heart a Doorway (Every Heart A Doorway   Fantasy         12.16  5       7    
+
+== price_bands ==
+price_band  books
+<20         196  
+20-35       288  
+35-50       318  
+50+         198  
+
+== top_tags ==
+tag                   quotes
+love                  14    
+inspirational         13    
+life                  13    
+humor                 12    
+books                 11    
+reading               7     
+friendship            5     
+friends               4     
+truth                 4     
+attributed-no-source  3     
+
+== top_authors ==
+author             quotes  avg_words
+Albert Einstein    10      18.0     
+J.K. Rowling       9       22.0     
+Marilyn Monroe     7       45.1     
+Dr. Seuss          6       21.2     
+Mark Twain         6       14.0     
+C.S. Lewis         5       34.8     
+Jane Austen        5       33.4     
+Bob Marley         3       56.7     
+Charles Bukowski   2       28.0     
+Eleanor Roosevelt  2       13.5     
