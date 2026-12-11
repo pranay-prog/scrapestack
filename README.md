@@ -47,7 +47,7 @@ Targets are the public scraping sandboxes [books.toscrape.com](https://books.tos
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/scrapestack.git
+git clone https://github.com/pranay-prog/scrapestack.git
 cd scrapestack
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
